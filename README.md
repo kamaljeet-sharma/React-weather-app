@@ -1,16 +1,154 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🌦️ React Weather App
 
-Currently, two official plugins are available:
+A modern and responsive Weather App built using **React** and **Vite** that allows users to search for any city and view real-time weather information through a weather API.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📸 Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+> Add screenshots of your project here.
 
-## Expanding the ESLint configuration
+Example:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![Home Page](./screenshots/home.png)
+
+---
+
+## 🚀 Features
+
+- 🔍 Search weather by city name
+- 🌡️ Display current temperature
+- ☁️ Show weather conditions
+- 💧 Display humidity
+- 🌬️ Show wind speed
+- 📱 Responsive design
+- ⚡ Fast performance with Vite
+- 🎨 Clean and user-friendly interface
+
+---
+
+## 🛠️ Tech Stack
+
+- React.js
+- Vite
+- JavaScript (ES6)
+- HTML5
+- CSS3
+- Weather API
+
+---
+
+## 📂 Project Structure
+
+```
+React-weather-app/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/kamaljeet-sharma/React-weather-app.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd React-weather-app
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+---
+
+## 📖 How It Works
+
+1. Enter the name of any city.
+2. Click the search button.
+3. The app fetches real-time weather data from the Weather API.
+4. Weather details are displayed instantly.
+
+---
+
+## 🎯 Learning Outcomes
+
+Through this project, I learned:
+
+- React Components
+- React Hooks
+- State Management
+- API Integration
+- Fetch API
+- Conditional Rendering
+- Responsive Web Design
+- Project Structure using Vite
+
+---
+
+## 🔮 Future Improvements
+
+- 🌍 Auto detect user's location
+- ⭐ Save favorite cities
+- 🌙 Dark/Light mode
+- 📅 7-day weather forecast
+- 🕒 Hourly forecast
+- 🌡️ Toggle °C / °F
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+If you'd like to improve this project:
+
+1. Fork the repository
+2. Create a new branch
+3. Make your changes
+4. Submit a Pull Request
+
+---
+
+## 👨‍💻 Author
+
+**Kamaljeet Sharma**
+
+- GitHub: https://github.com/kamaljeet-sharma
+- LinkedIn: *(https://www.linkedin.com/in/kamaljeet-sharma6321/)*
+
+---
+
+## ⭐ Support
+
+If you found this project helpful, don't forget to **Star ⭐ the repository**.
+
+It motivates me to build more amazing projects!
+
+---
