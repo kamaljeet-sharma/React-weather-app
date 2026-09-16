@@ -141,7 +141,7 @@ If you'd like to improve this project:
 **Kamaljeet Sharma**
 
 - GitHub: https://github.com/kamaljeet-sharma
-- LinkedIn: *(https://www.linkedin.com/in/kamaljeet-sharma6321/)*
+- LinkedIn: *(https://www.linkedin.com/in/kamaljeet-sharma-r264/)*
 
 ---
 
